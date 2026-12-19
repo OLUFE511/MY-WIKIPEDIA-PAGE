@@ -1,0 +1,72 @@
+header {
+    color: black;
+    font-size: larger;
+    text-align: center;
+}
+
+h1 {
+    text-align:center
+}
+
+form {
+    text-align:center
+}
+
+.logo-container {
+    justify-content: center;
+}
+
+.central-featured {
+  position: relative;
+  width: 550px;
+  height: 350px;
+  margin: 40px auto;
+  font-family: sans-serif;
+}
+
+/* Center the globe inside the container */
+.central-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: auto;
+}
+
+/* Base style for each text block */
+.lang-item {
+  position: absolute;
+  width: 150px;
+  text-align: center;
+}
+
+.lang-item a {
+  text-decoration: none;
+  color: #3366cc;
+}
+
+.lang-item strong {
+  display: block;
+  font-size: 16px;
+}
+
+.lang-item span {
+  display: block;
+  font-size: 13px;
+  color: #54595d;
+}
+
+/* Left Arc Coordinates (Top, Middle-Outward, Bottom) */
+.lang1 { top: 0%;  left: 12%; }
+.lang2 { top: 20%; left: 2%; }
+.lang3 { top: 42%; left: 0%; }
+.lang4 { top: 64%; left: 2%; }
+.lang5 { top: 84%; left: 12%; }
+
+/* Right Arc Coordinates (Top, Middle-Outward, Bottom) */
+.lang6  { top: 0%;  right: 12%; }
+.lang7  { top: 20%; right: 2%; }
+.lang8  { top: 42%; right: 0%; }
+.lang9  { top: 64%; right: 2%; }
+.lang10 { top: 84%; right: 12%; }
